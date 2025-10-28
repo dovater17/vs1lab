@@ -27,9 +27,18 @@
 
             <!-- ############### VS1Lab 1a Form 1 Start -->
             <form id="tag-form" action="/tagging" method="post">
-
-                <!-- ... your code here ... -->
-
+                <fieldset>
+                    <legend>Add a new GeoTag</legend>
+                    <label for="Latitude">Latitude:</label><br>
+                    <input type="text" id="Latitude" name="Latitude" value="47.4952165" disabled><br>
+                    <label for="Longitude">Longitude:</label><br>
+                    <input type="text" id="Longitude" name="Longitude" value="-121.7867599" disabled><br>
+                    <label for="Name">Name:</label><br>
+                    <input type="text" id="Name" name="Name" placeholder="e.g. Double R" required maxlength="10"><br>
+                    <label for="Hashtag">Hashtag:</label><br>
+                    <input type="text" id="Hashtag" name="Hashtag" placeholder="e.g. #cherrypie" pattern="#[A-Za-z]+" maxlength="11" minlength="2"><br>
+                    <input type="submit" name="Add Tag" value="Add Tag" />
+                </fieldset>
             </form>
             <!-- ############### VS1Lab 1a Form 1 End -->
 
@@ -41,7 +50,12 @@
             <!-- ############### VS1Lab 1a Form 2 Start -->
             <form class="discovery__search" id="discoveryFilterForm" action="/discovery" method="post">
 
-                <!-- ... your code here ... -->
+                <fieldset>
+                    <legend>Search</legend>
+                    <label for="Term/Keyword">Search term or keyword</label><br>
+                    <input type="text" id="Term/Keyword" name="Term/Keyword"><br>
+                    <button type="button" id="SearchTermButton">Search</button>
+                </fieldset>
 
             </form>
             <!-- ############### VS1Lab 1a Form 2 End -->
